@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tri Spark - Education Platform</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family:"Poppins",sans-serif;}
+    body {background:linear-gradient(135deg,#f9f9f9,#e3f2fd); display:flex;}
+
+    /* Sidebar */
+    .sidebar {
+      width:240px; background:#1e3c72; color:white; height:100vh;
+      padding:30px 20px; display:flex; flex-direction:column; justify-content:space-between;
+      position:fixed; left:0; top:0;
+    }
+    .logo {font-size:26px; font-weight:700; margin-bottom:40px;}
+    .menu ul {list-style:none;}
+    .menu li {margin:20px 0;}
+    .menu a {color:white; font-weight:500; text-decoration:none; transition:.3s;}
+    .menu a:hover {color:#ffb300;}
+    .contact {font-size:14px; line-height:1.5;}
+
+    /* Main Content */
+    .main {
+      margin-left:240px; padding:40px; width:100%;
+    }
+    .hero {
+      background:linear-gradient(135deg,#ff9800,#22aeff);
+      padding:50px; border-radius:20px; color:white; margin-bottom:50px;
+      display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap;
+    }
+    .hero h1 {font-size:42px; margin-bottom:15px;}
+    .hero p {font-size:18px; max-width:500px;}
+    .hero button {
+      margin-top:20px; padding:12px 25px; border:none;
+      border-radius:25px; background:white; color:#ff5722;
+      font-weight:600; cursor:pointer; transition:.3s;
+    }
+    .hero button:hover {background:#ffe0b2;}
+    .hero img {width:350px; border-radius:20px; margin-top:20px;}
+
+    /* Glassmorphism Cards */
+    .features {
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:30px; margin-bottom:60px;
+    }
+    .card {
+      background:rgba(255,255,255,0.6); backdrop-filter:blur(12px);
+      padding:25px; border-radius:20px; box-shadow:0 8px 20px rgba(0,0,0,0.1);
+      transition:.3s;
+    }
+    .card:hover {transform:translateY(-10px);}
+    .card h3 {color:#ff5722; margin-bottom:10px;}
+
+    /* Plans Section */
+    .plans {margin-bottom:60px;}
+    .plans h2 {text-align:center; margin-bottom:40px; font-size:32px; color:#1e3c72;}
+    .plan-grid {
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:30px;
+    }
+    .plan {
+      background:white; border:2px solid #ff9800; border-radius:20px;
+      padding:30px; text-align:center; transition:.3s;
+    }
+    .plan:hover {transform:scale(1.05);}
+    .plan h3 {color:#ff9800; margin-bottom:15px;}
+    .plan p {color:#555; margin-bottom:20px;}
+    .plan button {
+      padding:10px 25px; border:none; border-radius:20px;
+      background:#ff5722; color:white; cursor:pointer; font-weight:500;
+    }
+    .plan button:hover {background:#e64a19;}
+
+    /* About */
+    .about {
+      background:#f1f8e9; padding:50px; border-radius:20px;
+    }
+    .about h2 {color:#1e3c72; margin-bottom:20px;}
+    .about p {color:#444; font-size:18px; max-width:800px;}
+
+    /* Responsive */
+    @media(max-width:768px){
+      .sidebar {position:relative; width:100%; height:auto; flex-direction:row;}
+      .main {margin-left:0; padding:20px;}
+      .hero {flex-direction:column; text-align:center;}
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div>
+      <div class="logo">Tri Spark</div>
+      <div class="menu">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#plans">Plans</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="contact">
+      📧 support@trispark.com<br>
+      Follow Us: @TriSparkAI
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div>
+        <h1>Unlock Your Potential</h1>
+        <p>Tri Spark brings you high-quality online classes with flexible subscriptions. Learn from industry experts and boost your skills anytime, anywhere.</p>
+        <button>Get Started</button>
+      </div>
+      <img src="background2.jpg" alt="Learning">
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+      <div class="card">
+        <h3>Expert Mentors</h3>
+        <p>Guidance from certified trainers and subject experts across domains.</p>
+      </div>
+      <div class="card">
+        <h3>Interactive Learning</h3>
+        <p>Engage with live Q&A, assignments, and recorded classes.</p>
+      </div>
+      <div class="card">
+        <h3>Career Growth</h3>
+        <p>Boost employability with real-world skills and mentorship support.</p>
+      </div>
+    </section>
+
+    <!-- Plans -->
+    <section class="plans" id="plans">
+      <h2>Choose Your Plan</h2>
+      <div class="plan-grid">
+        <div class="plan">
+          <h3>Basic</h3>
+          <p>₹499/month<br>Access 10 classes</p>
+          <button>Subscribe</button>
+        </div>
+        <div class="plan">
+          <h3>Pro</h3>
+          <p>₹999/month<br>30+ classes + recordings</p>
+          <button>Subscribe</button>
+        </div>
+        <div class="plan">
+          <h3>Elite</h3>
+          <p>₹1499/month<br>Unlimited + 1:1 mentor</p>
+          <button>Subscribe</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <h2>About Tri Spark</h2>
+      <p>We are an online education and training venture committed to making learning accessible and affordable. With flexible subscription models and top educators, Tri Spark is shaping the future of online learning.</p>
+    </section>
+  </main>
+</body>
+</html>
